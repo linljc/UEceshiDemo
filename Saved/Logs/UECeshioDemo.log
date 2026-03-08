@@ -1186,3 +1186,19 @@ LogConfig: Set CVar [[r.Shadow.DetectVertexShaderLayerAtRuntime:1]]
 [2026.03.08-13.45.35:977][475]LogDirectoryWatcher: A directory notification for '../../../Engine/Plugins/' was aborted.
 [2026.03.08-13.47.17:780][939]LogDerivedDataCache: C:/Users/Administrator/AppData/Local/UnrealEngine/Common/DerivedDataCache: Maintenance finished in +00:00:28.845 and deleted 0 files with total size 0 MiB. Scanned 14874 files in 14548 folders with total size 2343 MiB.
 [2026.03.08-14.47.17:067][874]LogDerivedDataCache: C:/Users/Administrator/AppData/Local/UnrealEngine/Common/DerivedDataCache: Maintenance finished in +00:00:28.132 and deleted 0 files with total size 0 MiB. Scanned 14874 files in 14548 folders with total size 2343 MiB.
+[2026.03.08-15.33.05:081][446]LogActorFactory: Actor Factory attempting to spawn Class /Script/Engine.Actor
+[2026.03.08-15.33.05:081][446]LogActorFactory: Actor Factory attempting to spawn Class /Script/Engine.Actor
+[2026.03.08-15.33.05:082][446]LogActorFactory: Actor Factory spawned Class /Script/Engine.Actor as actor: Actor /Game/ThirdPerson/Maps/ThirdPersonMap.ThirdPersonMap:PersistentLevel.Actor_0
+[2026.03.08-15.33.05:082][446]LogActorFactory: Actor Factory spawned Class /Script/Engine.Actor as actor: Actor /Game/ThirdPerson/Maps/ThirdPersonMap.ThirdPersonMap:PersistentLevel.Actor_0
+[2026.03.08-15.33.05:862][483]LogActorFactory: Actor Factory attempting to spawn Class /Script/Engine.Actor
+[2026.03.08-15.33.05:862][483]LogActorFactory: Actor Factory attempting to spawn Class /Script/Engine.Actor
+[2026.03.08-15.33.05:879][483]LogActorFactory: Actor Factory spawned Class /Script/Engine.Actor as actor: Actor /Game/ThirdPerson/Maps/ThirdPersonMap.ThirdPersonMap:PersistentLevel.Actor_UAID_280C509B746C0BC602_1934515519
+[2026.03.08-15.33.05:879][483]LogActorFactory: Actor Factory spawned Class /Script/Engine.Actor as actor: Actor /Game/ThirdPerson/Maps/ThirdPersonMap.ThirdPersonMap:PersistentLevel.Actor_UAID_280C509B746C0BC602_1934515519
+[2026.03.08-15.33.07:877][578]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.03.08-15.33.07:945][578]LogPackageLocalizationCache: Processed 43 localized package path(s) for 2 prioritized culture(s) in 0.011964 seconds
+[2026.03.08-15.33.07:945][578]LogSerialization: UsePackageTrailer: 'true'
+[2026.03.08-15.33.07:947][578]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/ThirdPerson/Maps/ThirdPersonMap/9/53/JUIOJID4RYPFJQSHBSQI4G
+[2026.03.08-15.33.07:947][578]LogSavePackage: Moving 'D:/yidashuzi/UEProject/UEceshiDemo/Saved/JUIOJID4RYPFJQSHBSQI4G38897BC74C21D013170C13ABFD4892E9.tmp' to 'D:/yidashuzi/UEProject/UEceshiDemo/Content/__ExternalActors__/ThirdPerson/Maps/ThirdPersonMap/9/53/JUIOJID4RYPFJQSHBSQI4G.uasset'
+[2026.03.08-15.33.07:958][578]LogFileHelpers: InternalPromptForCheckoutAndSave took 82 ms
+[2026.03.08-15.33.07:965][578]AssetCheck: New page: 资产保存：Actor_UAID_280C509B746C0BC602_1934515519
+[2026.03.08-15.33.07:965][578]LogContentValidation: Display: 正在验证/Script/Engine.Actor /Game/ThirdPerson/Maps/ThirdPersonMap.ThirdPersonMap:PersistentLevel.Actor_UAID_280C509B746C0BC602_1934515519
